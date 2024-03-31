@@ -166,7 +166,6 @@ Estado actual: Represented
 Estado actual: Solution Needed
 # 3. Riesgos
 
-ni idea pq asi de rial no se me ocurre nada
-
 Riesgo a nivel de software:
+
 -No soporta la concurrencia, es decir si se ingresan 2 horas a la misma vez y para la misma fecha y hora.
