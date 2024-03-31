@@ -41,27 +41,27 @@ los miembros de para tener un buen comienzo.
 Al igual que en el punto anterior, evaluamos:
 1. Principles Established
 
-![WoW1](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/3c403c36-0d58-499f-8b44-ac99c5bd8bf7)
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/aa40bdb1-8df6-4e2a-b4ce-87636fa78424)
 
 2. Foundation Established
 
-![WoW2](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/4b320845-9aa6-4d85-b832-0ff1d47acde2)
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/b8ef5de7-0713-4530-b089-70df32429458)
 
 3. In Use
 
-![WoW3](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/5d669e05-3f64-479e-b276-79c6ba1cc5d7)
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/8297ca8e-0917-4d0e-9018-982ca6592112)
 
 4. In Place
 
-![WoW4](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/2c8296ef-7299-4460-8e2c-cd1d93fc64af)
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/4bdb3a15-1d37-423f-a1be-f2b39db5c2b3)
 
 5. Working Well
 
-![WoW5](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/cb66998f-3780-4757-af10-617146863c3b)
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/a51f02f7-6473-4a66-8fe5-0a3d7cd72419)
 
 6. Retired
 
-![WoW6](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/31e6101d-3ff3-4392-98ed-9e159b87f3a7)
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/a0c231aa-9d5c-49cf-86cf-d17bdaf26a25)
 
 Estado actual: Principles Established
 Medidas concretas y operacionales a implementar para alcanzar el siguiente estado: Pese a no haber
