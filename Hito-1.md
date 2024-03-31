@@ -32,7 +32,7 @@ equipo como la forma de trabajo desde 0, por lo que lo evaluaríamos el primero 
 
 ![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/0b4e83c6-e1fe-4ca6-b3e1-a5b823b254bc)
 
-*Estado actual: Seeded
+- Estado actual: Seeded
 
 Medidas concretas y operacionales a implementar para alcanzar el siguiente estado: Podemos aprovechar
 el hecho de que todos los miembros del equipo tienen experiencia en ’ponerse al día’ rápidamente para
