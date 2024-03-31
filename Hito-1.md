@@ -97,11 +97,29 @@ con los principios para poder pasar al estado siguiente.
 Estado actual: Started
 ## 2.4. Sistema de Software
 1. Architecture Selected
+
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/2341a629-13f9-443e-8830-3d92ed9c25ba)
+
 2. Demonstrable
+
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/f959ed8f-b784-471e-99a8-c33d43e0012e)
+
 3. Useable
+
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/8f881533-e405-457f-94bb-242f87df7416)
+
 4. Ready
+
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/c9068bdd-98be-4e5e-af8b-4e9c17096dbb)
+
 5. Operational
+
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/8c1fdd4a-fab1-4a94-9395-99bc8b25b029)
+
 6. Retired
+
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/0dac8090-24cd-4f96-a50b-6eac07fee2b7)
+
 Estado actual: Useable
 ## 2.5. Requisitos
 1. Conceived
@@ -131,11 +149,29 @@ Estado actual: Useable
 Estado actual: Acceptable
 ## 2.6. Stakeholders
 1. Recognized
+
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/5c168c0c-fcb9-4eae-8cf4-3b2d72381365)
+
 2. Represented
+
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/fe7c84b3-1ffe-4e7d-848a-1fe8a0cf3ccd)
+
 3. Involved
+
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/e870c5ab-ee30-46c4-b696-15040c112f17)
+
 4. In Agreement
+
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/d48d2304-f42b-4439-a28d-8f6ca4364480)
+
 5. Satisfied for Deployment
+
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/0f5ffc93-90dd-4c65-a049-2d8badbe152c)
+
 6. Satisfied in Use
+
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/32db42b3-c061-4b5c-a742-4664222018a8)
+
 Estado actual: Represented
 ## 2.7. Oportunidad
 1. Identified
