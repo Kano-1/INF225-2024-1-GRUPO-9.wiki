@@ -1,7 +1,7 @@
 # 1. Actualización de miembros
 José Castro, ROL: 202073550-6, continúa del grupo 6 del paralelo 201.
 
-Bastian Ortega, ROL: 202173547-k , continúa del grupo 11 del paralelo 201.
+Bastian Ortega, ROL: 202173547-k , se agrega del grupo 11 del paralelo 201.
 
 Francisco Rebolledo, ROL: 202004556-9 , se agrega del grupo 3 del paralelo 200.
 
