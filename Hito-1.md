@@ -106,11 +106,29 @@ Estado actual: Started
 Estado actual: Useable
 ## 2.5. Requisitos
 1. Conceived
+
+![req1](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/2b3d61f5-3c2a-4665-a19e-69d4150176df)
+
 2. Bounded
+
+![req2](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/c6fa2981-4d41-4fdd-8693-c360e6d720c1)
+
 3. Coherent
+
+![req3](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/8189f7a9-8a02-43af-a92d-e0f1123a5114)
+
 4. Acceptable
+
+![req4](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/b3084ad2-9f8a-49c4-961b-c80a1177c695)
+
 5. Addressed
+
+![req5](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/e1b6fbfa-219a-4141-9f9c-e43e44c49bf7)
+
 6. Fulfilled
+
+![req6](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/6188240a-54b2-44a0-965d-402e7acc426b)
+
 Estado actual: Acceptable
 ## 2.6. Stakeholders
 1. Recognized
@@ -122,11 +140,30 @@ Estado actual: Acceptable
 Estado actual: Represented
 ## 2.7. Oportunidad
 1. Identified
+
+![opportunity1](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/1db762f1-f0bf-4a24-8020-cb383da2824f)
+
 2. Solution Needed
+
+![opportunity2](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/fa4b3ba2-e8f0-4f37-96b1-90f1c267c996)
+
 3. Value Established
+
+![opportunity3](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/f0cf2745-e799-4824-bce4-2edcfc39c6bc)
+
 4. Viable
+
+![opportunity4](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/f3e29980-2cfe-49d7-ba9e-e36a736e4d5d)
+
 5. Addressed
+
+![opportunity5](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/a2c67dd4-494b-4b7c-a814-5022def77775)
+
 6. Benefit Accrued
+
+![opportunity6](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/bb03e646-71c9-44b9-8338-b73463c3fc0d)
+
 Estado actual: Solution Needed
 # 3. Riesgos
+
 ni idea pq asi de rial no se me ocurre nada
