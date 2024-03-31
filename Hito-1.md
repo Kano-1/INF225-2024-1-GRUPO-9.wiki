@@ -3,7 +3,7 @@ José Castro, ROL: 202073550-6, continúa del grupo 6 del paralelo 201.
 
 Bastian Ortega, ROL: 202173547-k , continúa del grupo 11 del paralelo 201.
 
-Francisco Rebolledo, ROL: 2y2son4|4y2son6|6y2son8y8|16 , continúa del grupo y del paralelo 201.
+Francisco Rebolledo, ROL: 202004556-9 , se agrega del grupo 3 del paralelo 200.
 
 Ian Rossi A., ROL: 202004612-3, continúa del grupo 6 del paralelo 201.
 
@@ -30,7 +30,6 @@ equipo como la forma de trabajo desde 0, por lo que lo evaluaríamos el primero 
 ![team4](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/193912e9-be8b-4f3b-917a-1ed01d7518b5)
 
 5. Adjourned
-
 
 ![team5](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/e7f583f2-9e08-4b69-9960-6eb932bb568b)
 
