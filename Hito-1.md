@@ -64,7 +64,8 @@ Al igual que en el punto anterior, evaluamos:
 
 ![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/a0c231aa-9d5c-49cf-86cf-d17bdaf26a25)
 
-Estado actual: Principles Established
+- Estado actual: Principles Established
+
 Medidas concretas y operacionales a implementar para alcanzar el siguiente estado: Pese a no haber
 trabajado juntos antes compartimos mucha experiencia en común, particularmente con el trabajo del
 proyecto durante el semestre pasado, al punto que solo necesitamos que los stakeholders esten de acuerdo
