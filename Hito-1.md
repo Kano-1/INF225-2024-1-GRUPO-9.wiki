@@ -8,8 +8,7 @@ Francisco Rebolledo, ROL: 202004556-9 , se agrega del grupo 3 del paralelo 200.
 Ian Rossi A., ROL: 202004612-3, continúa del grupo 6 del paralelo 201.
 
 # 2. Alphas
-Se usarán los Alpha del estándar Essence, de los cuales consideramos como prioridad en este momento el
-Forma de Trabajo y Equipo, por lo cual estos serán vistos primero.
+Se usarán los Alpha del estándar Essence, de los cuales consideramos como prioridad en este momento el Equipo y la Forma de Trabajo, por lo cual estos serán vistos antes que los demás Alphas.
 ## 2.1. Equipo
 Debido a que no tenemos continuidad total desde el semestre pasado, tenemos que establecer tanto el
 equipo como la forma de trabajo desde 0, por lo que lo evaluaríamos el primero como:
