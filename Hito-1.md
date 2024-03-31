@@ -14,23 +14,23 @@ Debido a que no tenemos continuidad total desde el semestre pasado, tenemos que 
 equipo como la forma de trabajo desde 0, por lo que lo evaluaríamos el primero como:
 1. Seeded
 
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/9228939b-f886-4e2a-b1ec-aab639951bc0)
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/5fb88eba-8f70-4ce6-b187-86251987bc90)
 
 2. Formed
 
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/dd91d5ef-122e-4047-a0f8-c32d2cc53e15)
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/a04a285c-e3b2-49bb-92d7-5fe4ca8c7e9e)
 
 3. Collaborating
 
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/33f7d942-3539-492e-a3ca-314c69e497f7)
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/716f12ac-4753-4524-acb9-fa687a1f5f1b)
 
 4. Performing
 
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/9974f4c7-f4d7-45f8-8dd0-f36af3fe8952)
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/d0d3b56f-4397-4b1f-9002-c2a2f4f3bd63)
 
 5. Adjourned
 
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/bb2d06f5-36fc-43d8-a761-7d9ebd8fbaa4)
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/0b4e83c6-e1fe-4ca6-b3e1-a5b823b254bc)
 
 Estado actual: Seeded
 Medidas concretas y operacionales a implementar para alcanzar el siguiente estado: Podemos aprovechar
