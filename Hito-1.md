@@ -14,7 +14,7 @@ Debido a que no tenemos continuidad total desde el semestre pasado, tenemos que 
 equipo como la forma de trabajo desde 0, por lo que lo evaluaríamos el primero como:
 1. Seeded
 
-![team1](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/2eced36d-5fba-4e78-8b41-90dd9f16c0c4){width=100}
+![team1](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/2eced36d-5fba-4e78-8b41-90dd9f16c0c4)
 
 2. Formed
 
