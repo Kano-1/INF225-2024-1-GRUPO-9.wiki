@@ -24,9 +24,15 @@ Los actores relevantes son:
 
 # Diagrama de contexto
 
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/a663c529-7144-44ea-9323-96fb4ecd47e5)
+
 # Modelo de dominio 
 
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/f98ac727-2ade-4635-a25c-d5ef55b0ae9d)
+
 # Proceso descrito por el cliente
+
+- Estamos trabajando para usted
 
 # Historias de usuario
 
