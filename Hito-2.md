@@ -20,7 +20,7 @@ Los actores relevantes son:
 
 - Médico Radiólogo Unidad Rx
 
-- ????Equipo de toma de imágenes  ????
+- ????Equipo de toma de imágenes????  
 
 # Diagrama de contexto
 
@@ -29,10 +29,23 @@ Los actores relevantes son:
 # Proceso descrito por el cliente
 
 # Historias de usuario
-## 1. Crear perfil único de paciente
 
-- Como secretaria quiero poder crear el perfil único del paciente para almacenar tanto su información personal como médica 
+## 1. Crear/modificar perfil único de paciente.
 
-### Criterio 1:
+- Como secretaria/o quiero poder crear el perfil único del paciente para almacenar tanto su información personal como médica.
 
-- 
+Criterios de aceptación:
+
+- Dado un paciente nuevo cuando solicita agendar una hora, entonces el encargado/a de registrar la hora crea un perfil con la información del paciente la cual quedará en la plataforma.
+
+- Dado un paciente cuando solicita editar información de su perfil, entonces el encargado/a de registrar la hora edita el perfil del cliente mediante la plataforma.
+
+## 2. Ver horarios disponibles.
+
+- Como secretario/a quiero poder ver las horas disponible de cada equipo para poder agendar horas.
+
+Criterios de aceptación:
+
+- Dado un paciente cuando solicita agendar una hora, entonces el encargado/a de registrar la hora podrá ver los horarios disponibles de cada equipo en la plataforma.
+
+- Dado un encargado/a de tomar exámenes cuando quiere revisar los horarios de los equipos, entonces a través de la plataforma podrá ver los horarios de los equipos en los cuales se tomarán exámenes. 
