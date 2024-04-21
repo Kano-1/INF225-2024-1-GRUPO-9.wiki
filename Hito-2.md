@@ -32,7 +32,15 @@ Los actores relevantes son:
 
 # Proceso descrito por el cliente
 
-- Estamos trabajando para usted
+El cliente mencionó que habrán múltiples personas que van a interactuar con el software como son:
+
+-Secretaria/o , TENS , pacientes , quienes van a interactuar con el software principalmente con todo lo relacionado con horas médicas. (Pacientes podrán solicitar sus propias horas una vez se les haya creado su perfil).
+
+-Jefe de unidad , de igual manera estará relacionado con las horas médicas pero sobre todo con los sobrecupos ya que él tendrá la autoridad y el permiso para dar sobrecupo.
+
+-Equipo , el software contendrá las horas correspondiente a cada equipo con su respectivo paciente. Además de interactuar con el software para ingresar el resultado obtenido en la ficha del paciente.  
+
+-Tecnólogo médico y médico Radiólogo, interactuaran con el software con el fin de poder ver los resultados de los exámenes de los pacientes. 
 
 # Historias de usuario
 
