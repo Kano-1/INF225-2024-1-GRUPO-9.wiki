@@ -20,7 +20,7 @@ Los actores relevantes son:
 
 - Médico Radiólogo Unidad Rx
 
-- ????Equipo de toma de imágenes????  
+- Equipo de toma de imágenes 
 
 # Diagrama de contexto
 
