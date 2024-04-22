@@ -28,7 +28,7 @@ Los actores relevantes son:
 
 # Modelo de dominio 
 
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/f98ac727-2ade-4635-a25c-d5ef55b0ae9d)
+![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/f7e3b13c-7f8c-45c7-acd7-9577541e019b)
 
 # Proceso descrito por el cliente
 
