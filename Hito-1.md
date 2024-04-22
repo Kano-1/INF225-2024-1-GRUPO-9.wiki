@@ -48,29 +48,8 @@ Estado actual: Useable
 
 Estado actual: Acceptable
 ## 2.6. Stakeholders
-1. Recognized
 
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/5c168c0c-fcb9-4eae-8cf4-3b2d72381365)
-
-2. Represented
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/fe7c84b3-1ffe-4e7d-848a-1fe8a0cf3ccd)
-
-3. Involved
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/e870c5ab-ee30-46c4-b696-15040c112f17)
-
-4. In Agreement
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/d48d2304-f42b-4439-a28d-8f6ca4364480)
-
-5. Satisfied for Deployment
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/0f5ffc93-90dd-4c65-a049-2d8badbe152c)
-
-6. Satisfied in Use
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/32db42b3-c061-4b5c-a742-4664222018a8)
+![STAKEHOLDERS](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/141551596/ebc8509f-e4ae-45cb-9c15-9ed8441f6ae9)
 
 Estado actual: Represented
 ## 2.7. Oportunidades
