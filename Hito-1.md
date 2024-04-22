@@ -23,29 +23,8 @@ trabajar en un proyecto nuevo, por lo que solo sería necesario establecer una c
 los miembros de para tener un buen comienzo.
 ## 2.2. Forma de trabajo
 Al igual que en el punto anterior, evaluamos:
-1. Principles Established
 
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/aa40bdb1-8df6-4e2a-b4ce-87636fa78424)
-
-2. Foundation Established
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/b8ef5de7-0713-4530-b089-70df32429458)
-
-3. In Use
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/8297ca8e-0917-4d0e-9018-982ca6592112)
-
-4. In Place
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/4bdb3a15-1d37-423f-a1be-f2b39db5c2b3)
-
-5. Working Well
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/a51f02f7-6473-4a66-8fe5-0a3d7cd72419)
-
-6. Retired
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/a0c231aa-9d5c-49cf-86cf-d17bdaf26a25)
+![WOW](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/141551596/3ed88fa8-30ea-4ce3-a796-cdddf92c3742)
 
 - Estado actual: Principles Established
 
