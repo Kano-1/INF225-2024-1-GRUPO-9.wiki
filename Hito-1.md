@@ -38,55 +38,13 @@ con los principios para poder pasar al estado siguiente.
 
 Estado actual: Started
 ## 2.4. Sistema de Software
-1. Architecture Selected
 
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/2341a629-13f9-443e-8830-3d92ed9c25ba)
-
-2. Demonstrable
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/f959ed8f-b784-471e-99a8-c33d43e0012e)
-
-3. Useable
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/8f881533-e405-457f-94bb-242f87df7416)
-
-4. Ready
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/c9068bdd-98be-4e5e-af8b-4e9c17096dbb)
-
-5. Operational
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/8c1fdd4a-fab1-4a94-9395-99bc8b25b029)
-
-6. Retired
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/0dac8090-24cd-4f96-a50b-6eac07fee2b7)
+![SOFTWARESYSTEM](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/141551596/163dc719-ebda-493c-a7d1-c4f1f3373b44)
 
 Estado actual: Useable
 ## 2.5. Requisitos
-1. Conceived
 
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/f7241e65-f23c-4d34-ba22-a0aa5cc6fa81)
-
-2. Bounded
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/d34ccea9-410c-4b9d-83e0-53904b7f4dbe)
-
-3. Coherent
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/b6bdd622-cca6-4c42-8e97-d192e8b471a6)
-
-4. Acceptable
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/69c60246-f955-473f-979c-cd9fbefc83c5)
-
-5. Addressed
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/1b68d690-59c4-4f97-bd7a-f3e70a4b7b37)
-
-6. Fulfilled
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/fc1a1641-819a-46a0-a703-e63a8082d468)
+![REQUIREMENTS](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/141551596/53727d7c-df2c-4c7a-9b69-e5ab91f609d5)
 
 Estado actual: Acceptable
 ## 2.6. Stakeholders
@@ -115,30 +73,9 @@ Estado actual: Acceptable
 ![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/32db42b3-c061-4b5c-a742-4664222018a8)
 
 Estado actual: Represented
-## 2.7. Oportunidad
-1. Identified
+## 2.7. Oportunidades
 
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/e6152f4a-dfb1-45d5-83ef-27ce89b05b62)
-
-2. Solution Needed
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/c69c50b2-929c-4bf0-aad0-78eb77e8521b)
-
-3. Value Established
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/bf3ef830-85db-4d3a-adb9-86724f2b127e)
-
-4. Viable
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/6c1644b0-408e-47dc-ae00-489526b1bc0b)
-
-5. Addressed
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/8496b404-94e1-4bd6-93f5-bdf746d8fa08)
-
-6. Benefit Accrued
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/0186ce9c-8f63-4352-9e1b-7336e9fb4311)
+![OPPORTUNITY](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/141551596/7afc0fdd-20cb-4e9f-bfa0-a2a9ca53c3a4)
 
 Estado actual: Solution Needed
 # 3. Riesgos
