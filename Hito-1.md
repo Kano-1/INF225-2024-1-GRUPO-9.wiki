@@ -9,6 +9,7 @@ Ian Rossi A., ROL: 202004612-3, continúa del grupo 6 del paralelo 201.
 
 # 2. Alphas
 Se usarán los Alpha del estándar Essence, de los cuales consideramos como prioridad en este momento el Equipo y la Forma de Trabajo, por lo cual estos serán vistos antes que los demás Alphas.
+
 ## 2.1. Equipo
 Debido a que no tenemos continuidad total desde el semestre pasado, tenemos que establecer tanto el
 equipo como la forma de trabajo desde 0, por lo que lo evaluaríamos el primero como:
@@ -21,8 +22,10 @@ Medidas concretas y operacionales a implementar para alcanzar el siguiente estad
 el hecho de que todos los miembros del equipo tienen experiencia en ’ponerse al día’ rápidamente para
 trabajar en un proyecto nuevo, por lo que solo sería necesario establecer una comunicación directa entre
 los miembros de para tener un buen comienzo.
+
 ## 2.2. Forma de trabajo
-Al igual que en el punto anterior, evaluamos:
+Al igual que en el punto anterior dado que no poseemos continuidad total del semestre pasado tendremos algunos
+problemas para iniciar y coordinar nuestras formas de trabajo por lo que debemos partir desde más atras:
 
 ![WOW](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/141551596/3ed88fa8-30ea-4ce3-a796-cdddf92c3742)
 
@@ -32,21 +35,29 @@ Medidas concretas y operacionales a implementar para alcanzar el siguiente estad
 trabajado juntos antes compartimos mucha experiencia en común, particularmente con el trabajo del
 proyecto durante el semestre pasado, al punto que solo necesitamos que los stakeholders esten de acuerdo
 con los principios para poder pasar al estado siguiente.
+
 ## 2.3. Trabajo
+El trabajo en si ya posee avances del semetre anterior por lo que inicia desde una fase superior y todos mantenemos
+cierto nivel de conocimiento previo en lo que respecta al trabajo y como manejarlo:
 
 ![WORK](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/141551596/8a85d76b-6cbb-4c38-8d86-46cf2838641d)
 
-Estado actual: Started
+- Estado actual: Started
+
 ## 2.4. Sistema de Software
+El Software no posee un diseño pulido al punto de ser utilizado por entidades reales a gusto, mas bien esta en una fase
+en la que es aceptable su uso, pero no al nivel deseado por una empresa seria y con necesidades claramente definidas:
 
 ![SOFTWARESYSTEM](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/141551596/163dc719-ebda-493c-a7d1-c4f1f3373b44)
 
-Estado actual: Useable
+- Estado actual: Useable
+
 ## 2.5. Requisitos
 
 ![REQUIREMENTS](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/141551596/53727d7c-df2c-4c7a-9b69-e5ab91f609d5)
 
-Estado actual: Acceptable
+- Estado actual: Acceptable
+
 ## 2.6. Stakeholders
 
 ![STAKEHOLDERS](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/141551596/ebc8509f-e4ae-45cb-9c15-9ed8441f6ae9)
