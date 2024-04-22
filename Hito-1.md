@@ -61,12 +61,16 @@ un punto aceptable para completar los alphas de requisitos pues si van surgiendo
 - Estado actual: Acceptable
 
 ## 2.6. Stakeholders
+Tras haber sido cambiados de proyecto 2 de nuestros compañeros identificamos que el software desarrollado representa al
+equipo de trabajo, pero aun no se siente del todo completo ni de prferencia de los usuarios:
 
 ![STAKEHOLDERS](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/141551596/ebc8509f-e4ae-45cb-9c15-9ed8441f6ae9)
 
 - Estado actual: Represented
 
 ## 2.7. Oportunidades
+Tras analizar el proyecto vemos que necesitamos arreglar aplunas partes de este para trabajar correctamente pero tenemos
+confianza en que después de estar todos al día con el trabajo se verá una clara mejoría en el diseño del proyecto:
 
 ![OPPORTUNITY](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/141551596/7afc0fdd-20cb-4e9f-bfa0-a2a9ca53c3a4)
 
@@ -74,6 +78,19 @@ un punto aceptable para completar los alphas de requisitos pues si van surgiendo
 
 # 3. Riesgos
 
-Riesgo a nivel de software:
+Riesgo a nivel de software(Ordenados por Prioridad):
 
--No soporta la concurrencia, es decir si se ingresan 2 horas a la misma vez y para la misma fecha y hora.
+1. No soporta la concurrencia, es decir si se ingresan 2 horas a la misma vez y para la misma fecha y hora, este
+no sabra como proceder con las peticiones y se generará una hora duplicada en el sistema. Una forma de solucionar
+este riesgo seria buscar un método tal que se esté constantemente verificando las horas y sus posibles duplicados,
+tal que si ocurre se mande un mensaje de error y pida agendar la hora otra vez.
+
+2. El software posee riesgos de que si se pierde u olvidan las cuentas de usuario administrador estos deberan ser
+creados mediante la base de datos, es decir, un posible cliente no tendria forma de recuperarlos sin ayuda. Una forma
+de arreglar este error podria ser el recuperar las contraseñas mediante un correo de verificación opcional en la 
+pestaña de inicio de sesión como ocurre en otras web apps.
+
+3. Un riesgo menos importante pero digno de destacar es la posibilidad de que se caiga o pierdan datos desde la base
+de datos y con esto se pueda caer en un problema a gran escala con las horas en el sistema. Este riesgo si bien suena
+muy perjudicial para el cliente se ve mediado por el distribuidor de la base de datos, tal que existen copias de
+seguridad e incluso se podria generar un guardado de las horas más proximas por si el error en la BD perdura un tiempo.
