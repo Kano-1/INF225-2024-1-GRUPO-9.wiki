@@ -34,7 +34,7 @@ proyecto durante el semestre pasado, al punto que solo necesitamos que los stake
 con los principios para poder pasar al estado siguiente.
 ## 2.3. Trabajo
 
-![WORK](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/141551596/20e9a8b5-3648-49a7-a3b2-7c598a2d057f)
+![WORK](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/141551596/8a85d76b-6cbb-4c38-8d86-46cf2838641d)
 
 Estado actual: Started
 ## 2.4. Sistema de Software
