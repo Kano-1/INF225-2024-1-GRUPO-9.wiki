@@ -33,29 +33,8 @@ trabajado juntos antes compartimos mucha experiencia en común, particularmente 
 proyecto durante el semestre pasado, al punto que solo necesitamos que los stakeholders esten de acuerdo
 con los principios para poder pasar al estado siguiente.
 ## 2.3. Trabajo
-1. Initiated
 
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/2db4734b-c026-4f17-a446-73cd4cc0cecd)
-
-2. Prepared
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/e7f00a37-bde0-4f27-9697-66bec2962121)
-
-3. Started
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/f8b1654a-3d25-42c8-98ae-4aeda36fc2e8)
-
-4. Under Control
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/33475f7c-3964-4b8e-b4e3-58756031cb05)
-
-5. Concluded
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/4637a967-1ff9-410a-bc94-e39c6c888582)
-
-6. Closed
-
-![image](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/121909049/728cdacb-61c3-4ff6-a1ff-d41a36cbc615)
+![WORK](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/141551596/20e9a8b5-3648-49a7-a3b2-7c598a2d057f)
 
 Estado actual: Started
 ## 2.4. Sistema de Software
