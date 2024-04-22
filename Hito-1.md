@@ -53,6 +53,8 @@ en la que es aceptable su uso, pero no al nivel deseado por una empresa seria y 
 - Estado actual: Useable
 
 ## 2.5. Requisitos
+Tras haber desarrollado el software bajo unas necesidades claras y satisfechas previamente podemos decir que partimos de
+un punto aceptable para completar los alphas de requisitos pues si van surgiendo nuevas necesidades las podremos manejar:
 
 ![REQUIREMENTS](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/141551596/53727d7c-df2c-4c7a-9b69-e5ab91f609d5)
 
@@ -62,12 +64,14 @@ en la que es aceptable su uso, pero no al nivel deseado por una empresa seria y 
 
 ![STAKEHOLDERS](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/141551596/ebc8509f-e4ae-45cb-9c15-9ed8441f6ae9)
 
-Estado actual: Represented
+- Estado actual: Represented
+
 ## 2.7. Oportunidades
 
 ![OPPORTUNITY](https://github.com/Kano-1/INF225-2024-1-GRUPO-9/assets/141551596/7afc0fdd-20cb-4e9f-bfa0-a2a9ca53c3a4)
 
-Estado actual: Solution Needed
+- Estado actual: Solution Needed
+
 # 3. Riesgos
 
 Riesgo a nivel de software:
