@@ -1,3 +1,7 @@
+# Consideraciones
+El puerto para los test es:
+
+
 # Caso de prueba 1
 
 Input:
@@ -29,3 +33,13 @@ Input:
 Output esperado:
 
 Contexto: 
+
+# Fotos del código funcionando
+
+## Inicio sesion
+
+## Registro
+
+## Ingreso hora
+
+## Consulta hora
